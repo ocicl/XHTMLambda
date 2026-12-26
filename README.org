@@ -5,7 +5,7 @@
 
 |---------+--------------------------------------------------------------|
 | source  | git:https://gitlab.common-lisp.net/xhtmlambda/XHTMLambda.git |
-| commit  | 4c80403                                                      |
+| commit  | 1484ef2                                                      |
 | systems | xhtmlambda                                                   |
 |---------+--------------------------------------------------------------|
   
